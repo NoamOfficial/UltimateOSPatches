@@ -1,0 +1,7 @@
+securitypatch:
+cmp ah, 0xFF
+je -2
+ret
+  cmp ah, 0xFB
+  je securitypatch
+jne securitypatch
